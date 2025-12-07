@@ -1,0 +1,22 @@
+{
+    "mohamed@gmail.com": {
+        "name": "mohamed",
+        "password": "asd10100",
+        "role": "host",
+        "phone": "01009712501"
+    },
+    "moaz@gmail.com": {
+        "name": "moaz",
+        "password": "asd10",
+        "role": "traveler"
+    },
+    "gamal@gmail.com": {
+        "name": "gamal",
+        "password": "zxc10",
+        "role": "traveler",
+        "bio": "اسمي جمال لدي 20 عام ",
+        "address": "مصر",
+        "nationality": "مصري",
+        "skills": "السواقه"
+    }
+}
